@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>თამთა და ლადოს ქორწილი</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .invite-container {
+            background: linear-gradient(to bottom, #ffffff 0%, #fffef5 100%);
+            max-width: 600px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            border: 3px solid #d4af37;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .invite-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #d4af37 0%, #f0e68c 50%, #d4af37 100%);
+        }
+
+        .invite-container::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #d4af37 0%, #f0e68c 50%, #d4af37 100%);
+        }
+
+        .header {
+            text-align: center;
+            padding: 40px 30px 20px;
+            border-bottom: 2px solid #d4af37;
+        }
+
+        .decorative-line {
+            width: 80px;
+            height: 2px;
+            background: #d4af37;
+            margin: 0 auto 20px;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            color: #1a1a1a;
+            margin-bottom: 10px;
+            font-weight: normal;
+            letter-spacing: 2px;
+        }
+
+        .header p {
+            font-size: 1.1em;
+            color: #d4af37;
+            font-style: italic;
+            letter-spacing: 1px;
+        }
+
+        .content {
+            padding: 50px 30px;
+            text-align: center;
+        }
+
+        .names {
+            margin-bottom: 40px;
+        }
+
+        .names h2 {
+            font-size: 2.2em;
+            color: #1a1a1a;
+            margin-bottom: 5px;
+            font-weight: normal;
+        }
+
+        .names .ampersand {
+            font-size: 1.5em;
+            color: #d4af37;
+            margin: 10px 0;
+            font-style: italic;
+        }
+
+        .divider {
+            width: 60px;
+            height: 1px;
+            background: #d4af37;
+            margin: 30px auto;
+        }
+
+        .details {
+            margin-bottom: 40px;
+        }
+
+        .detail-item {
+            margin-bottom: 25px;
+        }
+
+        .detail-label {
+            font-size: 0.9em;
+            color: #d4af37;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        .detail-value {
+            font-size: 1.3em;
+            color: #1a1a1a;
+            line-height: 1.5;
+        }
+
+        .date-value {
+            font-size: 1.4em;
+            font-weight: normal;
+        }
+
+        .location-value {
+            font-size: 1.2em;
+            line-height: 1.6;
+        }
+
+        .footer {
+            background: linear-gradient(90deg, #d4af37 0%, #f0e68c 50%, #d4af37 100%);
+            padding: 30px;
+            text-align: center;
+            border-top: 2px solid #d4af37;
+        }
+
+        .footer p {
+            color: #1a1a1a;
+            font-size: 1em;
+            font-style: italic;
+            letter-spacing: 1px;
+        }
+
+        .ornament {
+            font-size: 1.5em;
+            color: #d4af37;
+            margin: 20px 0;
+        }
+
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 2em;
+            }
+
+            .names h2 {
+                font-size: 1.8em;
+            }
+
+            .detail-value {
+                font-size: 1.1em;
+            }
+
+            .content {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="invite-container">
+        <div class="header">
+            <div class="decorative-line"></div>
+            <h1>დაგებასა</h1>
+            <p>ქორწილის მოწვევა</p>
+        </div>
+
+        <div class="content">
+            <div class="ornament">✦</div>
+
+            <div class="names">
+                <h2>თამთა</h2>
+                <div class="ampersand">&</div>
+                <h2>ლადო</h2>
+            </div>
+
+            <div class="divider"></div>
+
+            <p style="font-size: 1.1em; color: #1a1a1a; margin-bottom: 40px; font-style: italic;">
+                მოგვიწვევთ ჩვენი ქორწილის აღსრულების დღეს
+            </p>
+
+            <div class="details">
+                <div class="detail-item">
+                    <div class="detail-label">თარიღი</div>
+                    <div class="detail-value date-value">31 მაისი, 2026</div>
+                </div>
+
+                <div class="detail-item">
+                    <div class="detail-label">დრო</div>
+                    <div class="detail-value">საღამო 18:00</div>
+                </div>
+
+                <div class="detail-item">
+                    <div class="detail-label">ადგილი</div>
+                    <div class="detail-value location-value">
+                        ფრ. ხალვაშის 136<br>
+                        სარიტუალო დარბაზი "ლიდერ პალასი"
+                    </div>
+                </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <p style="font-size: 1em; color: #666; margin-top: 30px; font-style: italic;">
+                თქვენი თანამონაწილობა ჩვენთვის ძალიან მნიშვნელოვანია
+            </p>
+
+            <div class="ornament">✦</div>
+        </div>
+
+        <div class="footer">
+            <p>✦ With love ✦</p>
+        </div>
+    </div>
+</body>
+</html>
